@@ -1,0 +1,10 @@
+# internal docs — not part of the public repo
+/docs/
+
+# safety nets (also covered by app/.gitignore)
+.env
+.env.*
+!.env.sample
+node_modules/
+.vercel/
+.next/
